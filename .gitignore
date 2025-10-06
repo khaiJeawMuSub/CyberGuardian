@@ -1,0 +1,32 @@
+# Xcode / Swift
+DerivedData/
+build/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcuserdatad/
+
+# Swift Package Manager / Playgrounds
+.swiftpm/
+Packages/
+Package.resolved
+.playgroundbook/
+*.playground/
+*.playgroundpage/
+
+# CocoaPods 
+Pods/
+*.xcworkspace
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+
+# Misc
+.DS_Store
+*.swp
